@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mahsulotni o'chirish</title>
+</head>
+<body>
+
+    <h3 style="color: red;">Mahsulotni o'chirishni tasdiqlang</h3>
+
+    <p>Rostdan ham <strong>"{{ mahsulot.nomi }}"</strong> mahsulotini o'chirib tashlamoqchimisiz?</p>
+
+    <form method="post">
+        {% csrf_token %}
+
+        <button type="submit">Ha, o'chirilsin</button>
+        <a href="{% url 'royxat' %}">Yo'q, bekor qilish</a>
+    </form>
+
+</body>
+</html>
